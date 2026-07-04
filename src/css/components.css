@@ -1,0 +1,66 @@
+/* Reusable component classes — buttons, cards, tags, nav links */
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 bg-clay text-base font-body font-semibold
+         px-6 py-3 rounded-sm transition-colors duration-200 hover:bg-clay-dark
+         focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bone;
+}
+
+.btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 border border-sage/40 text-bone font-body font-medium
+         px-6 py-3 rounded-sm transition-colors duration-200 hover:border-clay hover:text-clay;
+}
+
+.eyebrow {
+  @apply text-xs uppercase tracking-widest2 text-clay font-semibold;
+}
+
+.section-heading {
+  @apply font-display text-3xl sm:text-4xl md:text-5xl text-bone leading-tight;
+}
+
+.card {
+  @apply bg-surface border border-white/5 rounded-sm overflow-hidden transition-transform duration-300;
+}
+
+.nav-link {
+  @apply text-sm text-sage hover:text-bone transition-colors duration-200 relative;
+}
+
+.tab-btn {
+  @apply px-4 py-2 text-sm font-medium text-sage border-b-2 border-transparent
+         transition-colors duration-200 hover:text-bone whitespace-nowrap;
+}
+
+.tab-btn[aria-selected="true"] {
+  @apply text-bone border-clay;
+}
+
+.input-field {
+  @apply w-full bg-surface border border-sage/30 text-bone placeholder:text-sage/60
+         px-4 py-3 rounded-sm text-sm transition-colors duration-200
+         focus:border-clay focus:outline-none;
+}
+
+.input-field[data-invalid="true"] {
+  @apply border-red-500/70;
+}
+
+.accordion-trigger {
+  @apply w-full flex items-center justify-between gap-4 py-5 text-left
+         text-bone font-display text-lg sm:text-xl transition-colors duration-200;
+}
+
+.slider-dot {
+  @apply w-2 h-2 rounded-full bg-sage/40 transition-all duration-300;
+}
+
+.slider-dot[data-active="true"] {
+  @apply w-6 bg-clay;
+}
+
+.slider-arrow {
+  @apply flex items-center justify-center w-11 h-11 rounded-full border border-sage/30 text-bone
+         transition-colors duration-200 hover:border-clay hover:text-clay
+         disabled:opacity-30 disabled:cursor-not-allowed;
+}

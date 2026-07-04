@@ -1,0 +1,12 @@
+{
+  "name": "drift-travel",
+  "version": "1.0.0",
+  "description": "Drift — slow travel to remote places. Dark/minimal travel & tourism site.",
+  "scripts": {
+    "build": "tailwindcss -i ./src/css/tailwind.css -o ./dist/output.css --minify",
+    "watch": "tailwindcss -i ./src/css/tailwind.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.13"
+  }
+}
